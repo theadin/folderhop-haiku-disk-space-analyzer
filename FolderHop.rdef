@@ -1,0 +1,23 @@
+/* The signature must match kAppSignature in AppInfo.h. */
+resource app_signature "application/x-vnd.FolderHop";
+
+/* Only one copy of the program runs at a time. */
+resource app_flags B_SINGLE_LAUNCH;
+
+/* Version details shown by Tracker and the About window. The package scripts
+   also read the version from here. */
+resource app_version {
+	major = 0,
+	middle = 1,
+	minor = 0,
+	variety = B_APPV_FINAL,
+	internal = 0,
+	short_info = "FolderHop: Disk Space Analyzer",
+	long_info = "Shows how much space folders and files use."
+};
+
+/* Lets folders and drives be dropped on the program's icon. */
+resource file_types message {
+	"types" = "application/x-vnd.Be-directory",
+	"types" = "application/x-vnd.Be-volume"
+};

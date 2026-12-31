@@ -1,0 +1,28 @@
+name			folderhop
+version			@VERSION@-@REVISION@
+architecture	x86_64
+summary			"FolderHop: Disk Space Analyzer"
+description		"FolderHop: Disk Space Analyzer shows which folders and files use the space on a drive.
+
+Scan a whole drive or a single folder, and browse the result as a tree with sizes, percentages and counts, or as a list of the largest files. Zoom into any folder without scanning again, show items in Tracker, move them to the Trash, and export the result as CSV."
+packager		"Adin Aronson"
+vendor			"Adin Aronson"
+licenses {
+	"FolderHop"
+}
+copyrights {
+	"2026 Adin Aronson"
+	"1991-2000 Be Incorporated (BColumnListView)"
+	"2001-2026 Haiku, Inc. and contributors (parts of Haiku's static libraries)"
+}
+urls {
+	"https://github.com/theadin/folderhop-haiku-disk-space-analyzer"
+}
+provides {
+	folderhop = @VERSION@
+	app:FolderHop = @VERSION@
+}
+requires {
+	haiku >= r1~beta6
+	lib:libstdc++
+}
