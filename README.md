@@ -10,7 +10,10 @@ A native disk space analyzer for [Haiku OS](https://www.haiku-os.org), written i
 
 You need 64-bit Haiku R1/beta6 or newer.
 
-Download the `.hpkg` from [GitHub releases](https://github.com/theadin/folderhop-haiku-disk-space-analyzer/releases) and open it. FolderHop is then in Deskbar under Applications.
+- **With HaikuDepot:** add the repository `https://spritzdepot.desktoponfire.com/repo/x86_64/current`, then install FolderHop like any other package.
+- **By hand:** download the `.hpkg` from the [Spritz Depot listing](https://spritzdepot.desktoponfire.com/app/io.github.theadin.folderhop) or from [GitHub releases](https://github.com/theadin/folderhop-haiku-disk-space-analyzer/releases), and open it.
+
+FolderHop is then in Deskbar under Applications.
 
 ## Using it
 
