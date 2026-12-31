@@ -2,7 +2,7 @@
 
 A native disk space analyzer for [Haiku OS](https://www.haiku-os.org), written in C++. Scan a whole drive or a single folder, and see which folders and files use the space.
 
-**Status:** version 0.1.0 is the first release. Tested on 64-bit Haiku R1/beta6.
+**Status:** an early version. 0.1.1 is the latest release. Tested on 64-bit Haiku R1/beta6.
 
 ![FolderHop on Haiku: the folder tree with sizes and percentages](docs/screenshots/tree-view.png)
 

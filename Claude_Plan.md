@@ -123,3 +123,8 @@ No Git commands are part of this plan.
 - **Prepared:** `dist/` (not in git) has the package (sha256 `34b61be37445d61447eae39f27f3a8c47df68d1926c5a12e7778cc1218ffa74e`), release notes, listing text, icon and screenshots with made-up files. The package is installed on the Haiku PC and starts from Deskbar.
 - **Published (31 December 2026):** the public repository <https://github.com/theadin/folderhop-haiku-disk-space-analyzer> and its release `v0.1.0`. The public download has the right checksum.
 - **Spritz Depot (31 December 2026):** the user published the listing, <https://spritzdepot.desktoponfire.com/app/io.github.theadin.folderhop>. Checked: its text, that the icon and screenshots load, that its download has the published checksum, and that Haiku's package manager finds the package in the repository. It follows the latest GitHub release with the pattern `folderhop-*-{arch}.hpkg`, so nothing has to be entered there for a new version.
+
+### Release 0.1.1 (31 December 2026)
+
+- **Contents:** only the package description changed ("disk usage"). A plain `pkgman search` looks at the name and summary; it needs `-s full` to look at the description.
+- **Package:** `dist/folderhop-0.1.1-1-x86_64.hpkg` (sha256 `59f4511a2d3ac43d61cdd45c0ce58913ea170389e1619aec45f8c0c373474c0e`). Tested from an unpacked copy, because the user had FolderHop open; not installed.
