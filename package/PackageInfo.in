@@ -1,7 +1,7 @@
 name			folderhop
 version			@VERSION@-@REVISION@
 architecture	x86_64
-summary			"FolderHop: Disk Space Analyzer"
+summary			"FolderHop: Disk Space Analyzer, shows disk usage by folder and file"
 description		"FolderHop: Disk Space Analyzer shows the disk usage of a drive: which folders and files take up the space.
 
 Scan a whole drive or a single folder, and browse the result as a tree with sizes, percentages and counts, or as a list of the largest files. Zoom into any folder without scanning again, show items in Tracker, move them to the Trash, and export the result as CSV."

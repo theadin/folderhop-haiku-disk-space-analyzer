@@ -128,3 +128,9 @@ No Git commands are part of this plan.
 
 - **Contents:** only the package description changed ("disk usage"). A plain `pkgman search` looks at the name and summary; it needs `-s full` to look at the description.
 - **Package:** `dist/folderhop-0.1.1-1-x86_64.hpkg` (sha256 `59f4511a2d3ac43d61cdd45c0ce58913ea170389e1619aec45f8c0c373474c0e`). Tested from an unpacked copy, because the user had FolderHop open; not installed.
+
+### Release 0.1.2 (31 December 2026)
+
+- **Contents:** only the package summary changed: "FolderHop: Disk Space Analyzer, shows disk usage by folder and file", because a plain `pkgman search` looks at the summary.
+- **Package:** `dist/folderhop-0.1.2-1-x86_64.hpkg` (sha256 `05326007d319dbfc3519e5c3e9e43d96318ee94a2111e2fcd044a88ce239af3d`). Tested from an unpacked copy, because the user had FolderHop open; not installed.
+- **Spritz Depot** picked up 0.1.1 by itself, so following the latest GitHub release works.
